@@ -94,8 +94,7 @@ export function BirthdayGreeting() {
               <span className="mt-1 block">Wissami!</span>
             </h1>
             <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-neutral-600 sm:text-base dark:text-neutral-300">
-              Wishing you a day as lovely and bright as you are. You deserve all the love, laughter,
-              and happiness in the world! 💖
+              koul eam w nti b khir w koul eam w nti liya, ya my princesse. Hope on your next birthday i will be beisde you
             </p>
             <div className="mt-5 flex justify-center gap-3 text-2xl" aria-hidden="true">
               <span>🌷</span><span>🌸</span><span>🌼</span><span>🌺</span><span>🌷</span>
