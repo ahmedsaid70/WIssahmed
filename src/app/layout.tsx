@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { NavBar } from "@/components/NavBar";
+import { BirthdayGreeting } from "@/components/BirthdayGreeting";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div className="flex h-[calc(100dvh-var(--nav-height))] flex-col overflow-y-auto">
           {children}
         </div>
+        <BirthdayGreeting />
       </body>
     </html>
   );
