@@ -21,7 +21,7 @@ const petals = Array.from({ length: 18 }, (_, index) => ({
   rotate: index % 2 === 0 ? 360 : -360,
 }));
 
-const DISPLAY_DURATION_MS = 10_000;
+const DISPLAY_DURATION_MS = 30_000;
 
 export function BirthdayGreeting() {
   const [isBirthday, setIsBirthday] = useState(false);
@@ -89,7 +89,7 @@ export function BirthdayGreeting() {
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-rose-500 dark:text-rose-400">
               Today is all about you
             </p>
-            <h1 className="mt-3 text-4xl font-bold leading-tight text-rose-600 sm:text-5xl dark:text-rose-400">
+            <h1 class="mt-3 text-4xl font-bold leading-tight text-rose-600 sm:text-5xl dark:text-rose-400">
               Happy Birthday,
               <span className="mt-1 block">Wissami!</span>
             </h1>
